@@ -36,3 +36,7 @@ Open the Local address shown in the terminal.
 ## Project status
 
 The website interface is working. Database saving and email notifications are still in progress.
+
+## Live Demo
+
+[Open Smart Campus Support Portal](https://smart-campus-support-portal.vercel.app/#home)
