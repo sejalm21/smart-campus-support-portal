@@ -40,3 +40,7 @@ The website interface is working. Database saving and email notifications are st
 ## Live Demo
 
 [Open Smart Campus Support Portal](https://smart-campus-support-portal.vercel.app/#home)
+
+## Home Page Preview
+
+![Smart Campus Support Portal Home Page](public/docs/image.png)
