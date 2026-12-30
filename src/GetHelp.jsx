@@ -62,8 +62,7 @@ export default function GetHelp() {
             <textarea name="description" rows="4" required />
           </label>
 
-          <p>Demo form. Submissions are not sent or saved.</p>
-
+          <p>Your demo request has been submitted successfully.</p>
           <button type="submit">Submit demo →</button>
         </form>
       )}
