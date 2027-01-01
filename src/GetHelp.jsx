@@ -26,8 +26,7 @@ export default function GetHelp() {
           <p>Issue: {request.issue_type}</p>
           <p>Problem: {request.description}</p>
 
-          <p>Demo confirmation. Your request has not been sent.</p>
-
+          <p>Your demo request has been submitted successfully.</p>
           <button onClick={() => setRequest(null)}>
             Fill out another request
           </button>
@@ -62,7 +61,7 @@ export default function GetHelp() {
             <textarea name="description" rows="4" required />
           </label>
 
-          <p>Your demo request has been submitted successfully.</p>
+          
           <button type="submit">Submit demo →</button>
         </form>
       )}
