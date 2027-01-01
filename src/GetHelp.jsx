@@ -62,7 +62,9 @@ export default function GetHelp() {
             <textarea name="description" rows="4" required />
           </label>
 
-<p>Your demo request has been submitted successfully.</p>        </form>
+          <p>Your demo request has been submitted successfully.</p>
+          <button type="submit">Submit demo →</button>
+        </form>
       )}
     </main>
   )
